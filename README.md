@@ -110,15 +110,3 @@ Open [http://localhost:5173](http://localhost:5173) in your browser to view the 
 ## <a name="links">🔗 Links</a>
 
 A live project link is [here](https://github.com/rahulsharma66/dragonballz)
-
-## <a name="more">🚀 More</a>
-
-**Follow for more upcoming modern projects**
-
-<div align="center">
-  <a href="https://github.com/rahulsharma66" target="_blank">
-    <img src="https://github.com/Ofarouq310/Ofarouq310/blob/main/banner1-edited.png" height="250" />
-  </a>
-</div>
-
-#
