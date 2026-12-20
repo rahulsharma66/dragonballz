@@ -1,7 +1,7 @@
 <div align="center">
   <br />
     <a href="https://youtu.be/QRrPE9aj3wI?feature=shared" target="_blank">
-      <img src="https://github.com/Ofarouq310/dragon-ballz/blob/ui-enhancements-readme/src/assets/imgs/freepik-dragon-ballz-20250824182933k2rR.jpeg" alt="Project Banner" width="700">
+      <img src="src/assets/imgs/freepik-dragon-ballz-20250824182933k2rR.jpeg" alt="Project Banner" width="700">
     </a>
   <br />
 
@@ -17,6 +17,10 @@
    <div align="center">
      A Dragon Ball Z website that features various games and offers a straightforward introduction to the story and heroes of the franchise.
     </div>
+
+   <p align="center">
+    Created by <b>Rahul Sharma</b>
+   </p>
 </div>
 
 ## 📋 <a name="table">Table of Contents</a>
@@ -31,6 +35,7 @@
 ## <a name="introduction">🤖 Introduction</a>
 
 Design a Dragon Ball Z website using React, Tailwind, and GSAP, incorporating reusable and maintainable components while adding stunning GSAP animations.
+Created by <b>Rahul Sharma</b>.
 
 ## <a name="tech-stack">⚙️ Tech Stack</a>
 
@@ -80,7 +85,7 @@ Make sure you have the following installed on your machine:
 **Cloning the Repository**
 
 ```bash
-git clone https://github.com/Ofarouq310/dragon-ballz.git
+git clone https://github.com/rahulsharma66/dragonballz.git
 cd dragon-ballz
 ```
 
@@ -104,14 +109,14 @@ Open [http://localhost:5173](http://localhost:5173) in your browser to view the 
 
 ## <a name="links">🔗 Links</a>
 
-A live project link is [here](https://dragon-ballz.vercel.app/)
+A live project link is [here](https://github.com/rahulsharma66/dragonballz)
 
 ## <a name="more">🚀 More</a>
 
 **Follow for more upcoming modern projects**
 
 <div align="center">
-  <a href="https://github.com/Ofarouq310" target="_blank">
+  <a href="https://github.com/rahulsharma66" target="_blank">
     <img src="https://github.com/Ofarouq310/Ofarouq310/blob/main/banner1-edited.png" height="250" />
   </a>
 </div>
